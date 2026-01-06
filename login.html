@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>login</title>
+    <!-- Link to external CSS stylesheet -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Main page container with 50/50 flexbox layout -->
+    <main class="page">
+        <!-- Left panel: Image gallery -->
+        <aside class="left">
+            <!-- Inner wrapper for left panel content -->
+            <div class="left-inner">
+                <!-- First image card -->
+                <div class="img-card">
+                    <img src="img/image1.jpg" alt="Image 1">
+                </div>
+                <!-- Second image card -->
+                <div class="img-card">
+                    <img src="img/image2.jpg" alt="Image 2">
+                </div>
+            </div>
+        </aside>
+        <!-- Right panel: Login form -->
+        <section class="right">
+            <!-- Content wrapper -->
+            <div class="content">
+                <!-- Page title -->
+                <h1 class="title">Login</h1>
+                <!-- Login form -->
+                <form class="form">
+                    <!-- Grid container for form fields -->
+                    <div class="grid">
+                        <!-- Username field -->
+                        <div>
+                            <label for="username">Username</label>
+                            <input id="username">
+                        </div>
+                        <!-- Password field -->
+                        <div>
+                            <label for="password">Password</label>
+                            <input id="password">
+                        </div>
+                    </div>
+                    <!-- Action buttons row -->
+                    <div class="actions">
+                        <!-- Cancel button -->
+                        <button type="button" class="btn btn-outline">Cancel</button>
+                        <!-- Submit button -->
+                        <button type="submit" class="btn btn-primary">Login</button>
+                    </div>
+                </form>
+            </div>
+        </section>
+    </main>
+</body>
+</html>
